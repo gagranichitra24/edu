@@ -1,0 +1,16 @@
+{
+  "name": "rural-edu-gamified-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive Gamified Learning Platform for Rural Indian Kids - Tailwind CSS static site",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/styles/tailwind.css -o ./public/tailwind.css --watch",
+    "build": "tailwindcss -i ./src/styles/tailwind.css -o ./public/tailwind.css --minify",
+    "start": "powershell -NoLogo -NoProfile -Command \"Start-Process http://localhost:8000; python -m http.server 8000\""
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17"
+  }
+}

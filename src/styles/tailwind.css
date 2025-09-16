@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-yellow: #FFD166;
+    --brand-green: #06D6A0;
+    --brand-orange: #EF8354;
+    --brand-dark: #073B4C;
+  }
+  html { scroll-behavior: smooth; }
+}
+
+@layer components {
+  .btn-cartoon {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-bubble font-display text-lg shadow-cartoon transition-transform hover:-translate-y-0.5 active:translate-y-0 bg-brand-orange text-white;
+  }
+  .card-cartoon {
+    @apply bg-white rounded-bubble shadow-cartoon border-4 border-brand-dark;
+  }
+  .badge-filter {
+    @apply px-4 py-2 rounded-full border-2 border-brand-dark bg-brand-yellow text-brand-dark font-semibold shadow-cartoon cursor-pointer select-none;
+  }
+}
+
+
